@@ -1,17 +1,19 @@
 <main>
+  <h2>Lista de Produtos</h2>
 
-    <h2>Lista de Produtos</h2>
-    
-    <div *ngFor="let p of produtos">
-      <div>
-        <p>
-          {{ p.nome }} - R$ {{ p.preco }} - Qtd: {{ p.quantidade }}
-        </p>
-        <div>
-          <button>Atualizar</button>
-          <button>Deletar</button>
-          <button>Vender</button>
+    <div class="card-pai">
+      <div class="card" *ngFor="let p of produtos">
+        <div class="cards">
+          <p>
+            {{ p.nome }} - R$ {{ p.preco }} - Qtd: {{ p.quantidade }}
+          </p>
+          <div class="bnts">
+            <button>Atualizar</button>
+            <button>Deletar</button>
+            <button>Vender</button>
+          </div>
         </div>
       </div>
+
     </div>
 </main>
