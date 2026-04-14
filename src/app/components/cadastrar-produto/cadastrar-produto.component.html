@@ -1,10 +1,22 @@
 <main>
-    <div>
-       <form action="">
-           <input type="text" placeholder="nome o produto">
-           <input type="number" placeholder="valor">
-           <input type="number" placeholder="quantidade">
-           <button>Adicionar</button> 
-       </form>
+  <h2>Cadastrar Produto</h2>
+
+  <div class="card-pai">
+    <div class="card">
+      <div class="cards">
+
+        <form>
+          <input [(ngModel)]="nome" name="nome" type="text" placeholder="Nome do produto">
+          <input [(ngModel)]="preco" name="preco" type="number" placeholder="Valor">
+          <input [(ngModel)]="quantidade" name="quantidade" type="number" placeholder="Quantidade">
+
+          <div class="bnts">
+            <button id="cadastrar" type="button" (click)="cadastrar()">Adicionar</button> 
+            <button type="button" (click)="voltarLista()">Voltar</button>
+          </div>
+        </form>
+
+      </div>
     </div>
+  </div>
 </main>

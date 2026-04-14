@@ -6,11 +6,17 @@ import { HttpClient } from '@angular/common/http';
 })
 export class ProdutoService {
 
-  private api = 'http://localhost:3000/produtos-cadastrados'; 
+  private api = 'http://localhost:3000/'; 
 
   constructor(private http: HttpClient) { }
 
+  cadastrarProduto(produto: any) {
+    let url = this.api + 'cadastrar-produto';
+    return this.http.post(url, produto);
+  }
+
   getProdutos(){
-    return this.http.get(this.api);
+    let url = this.api + 'produtos-cadastrados';
+    return this.http.get(url);
   }
 }
